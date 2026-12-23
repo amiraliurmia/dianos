@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070a08">
+  <title>DIANOS — Live Music & Production</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><img class="brand-logo" src="assets/dianos-logo.jpeg" alt="لوگوی DIANOS"><span id="brandName">DIANOS</span></a>
+  <nav><a href="#poll">نظرسنجی و درخواست</a><a href="#highlights">هایلایت‌ها</a><a href="#schedule">برنامه استریم</a><a href="#supporters">حامیان</a><a href="#support">حمایت</a></nav>
+  <a class="live-link" id="kickLink" href="https://ttr.ir/s8ws29" target="_blank" rel="noopener">ورود به Kick <span>↗</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+</header>
+<div class="status-bar neon" id="statusBar"><span class="lamp"></span><b id="statusText">استریم آفلاین است</b><a class="button primary" id="statusLink" target="_blank" rel="noopener">ورود به استریم</a></div>
+<div class="ticker" aria-hidden="true"><div>♪ موسیقی زنده ♫ ساخت بیت ♪ درخواست آهنگ ♫ نظرسنجی زنده ♪ DIANOS ♫ موسیقی زنده ♫ ساخت بیت ♪ درخواست آهنگ ♫ نظرسنجی زنده ♪ DIANOS</div></div>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-copy">
+      <div class="eyebrow"><i></i> LIVE MUSIC • BEATS • CREATION</div>
+      <h1>صدا رو<br><em>خلق کن.</em></h1>
+      <p>اینجا جاییه که موسیقی زنده ساخته می‌شه؛ از اولین بیت تا آخرین لحظه‌ی استریم.</p>
+      <div class="hero-actions"><a class="button primary" id="heroKick" href="https://ttr.ir/s8ws29" target="_blank" rel="noopener">تماشای استریم <span>↗</span></a><a class="button ghost" href="#highlights">دیدن بهترین لحظه‌ها ↓</a></div>
+      <div class="hero-meta"><span><b class="pulse"></b> DIANOS COMMUNITY</span><span>LIVE • CREATE • REPEAT</span></div>
+    </div>
+    <div class="hero-art" aria-label="تصویر گرافیکی استودیو موسیقی">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="vinyl"><div class="vinyl-core">D<span>♪</span></div></div>
+      <div class="art-tag">SOUND<br>IN MOTION</div>
+    </div>
+    <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>01 / 06</span></div>
+  </section>
+
+  <section class="section fan-zone" id="poll">
+    <div class="box neon"><h2>نظر<em>سنجی</em></h2><h3 id="pollQuestion"></h3><div id="pollOptions"></div><p class="muted" id="pollMsg"></p></div>
+    <div class="box neon"><h2>درخواست <em>آهنگ</em></h2><input id="reqName" maxlength="40" placeholder="اسم تو"><input id="reqSong" maxlength="100" placeholder="اسم آهنگ و خواننده"><button class="button primary" id="reqSend">ارسال درخواست</button><p class="muted" id="reqMsg"></p><ul id="reqList"></ul></div>
+  </section>
+
+  <section class="section highlights" id="highlights">
+    <div class="section-head"><div><div class="eyebrow">THE GOOD PARTS</div><h2>لحظه‌های <em>ماندگار</em></h2></div><p>بهترین اتفاق‌های هر استریم، اینجا دوباره زنده می‌شن.</p></div>
+    <div class="story-row" id="storyRow"><div class="empty-state">هنوز هایلایتی اضافه نشده؛ به‌زودی اینجا پر از لحظه‌های خفن می‌شه.</div></div>
+  </section>
+
+  <section class="section schedule-section" id="schedule">
+    <div class="section-head"><div><div class="eyebrow">DON'T MISS THE SESSION</div><h2>قرار هر <em>شب</em></h2></div><p>برای ساختن صدا، هر شب یه قرار تازه داریم.</p></div>
+    <div class="countdown neon" id="countdown" hidden></div><div class="schedule-card neon"><div class="schedule-icon">◷</div><div><span class="muted">برنامه‌ی هفتگی استریم</span><h3 id="scheduleText">هر شب — ساعت ۲۱:۰۰</h3><p id="scheduleNote">موسیقی زنده، ساخت بیت و همراهی با کامیونیتی</p></div><a id="scheduleKick" href="https://ttr.ir/s8ws29" target="_blank" rel="noopener">یادآوری و ورود <b>↗</b></a></div>
+  </section>
+
+  <section class="section supporters-section" id="supporters">
+    <div class="section-head"><div><div class="eyebrow">THE REAL MVPs</div><h2>حامی‌های <em>همیشگی</em></h2></div><p>این صدا با حمایت شما بلندتر می‌شه.</p></div>
+    <div class="supporter-grid" id="supporterGrid"><div class="empty-state">لیست حامی‌ها هنوز توسط ادمین تکمیل نشده.</div></div>
+  </section>
+
+  <section class="support-banner" id="support">
+    <div class="support-copy"><div class="eyebrow">POWER THE NEXT TRACK</div><h2>قدم بعدی رو<br><em>با هم بسازیم.</em></h2><p id="goalTitle">هدف بعدی: ارتقای تجهیزات استودیو</p><div class="progress-label"><span id="goalRaised">۰</span><span id="goalTarget">از ۱۰,۰۰۰,۰۰۰ تومان</span></div><div class="progress"><span id="goalBar"></span></div><small id="goalPercent">۰٪ تکمیل شده</small></div>
+    <div class="support-cta"><div class="donut">D<span>♥</span></div><a class="button primary" id="donateLink" href="#" target="_blank" rel="noopener">حمایت از DIANOS ↗</a><span>هر حمایت، یه قدم به صدای بعدی نزدیک‌ترمون می‌کنه.</span></div>
+  </section>
+</main>
+<footer><a class="brand" href="#home"><img class="brand-logo" src="assets/dianos-logo.jpeg" alt="لوگوی DIANOS">DIANOS</a><span>ساخته‌شده برای عشق به موسیقی.</span><div class="socials" id="socialLinks"></div><button class="admin-open" id="adminOpen">ورود ادمین</button></footer>
+<a class="button primary notify" id="notify" target="_blank" rel="noopener" hidden>🔔 خبرم کن</a>
+
+<div class="modal" id="storyModal" aria-hidden="true"><button class="modal-close" id="storyClose">×</button><div class="story-viewer" id="storyViewer"></div><div class="story-controls"><button id="storyPrev">↑ قبلی</button><span id="storyCounter">1 / 1</span><button id="storyNext">بعدی ↓</button></div></div>
+<div class="modal admin-modal" id="adminModal" aria-hidden="true">
+  <div class="admin-shell"><div class="admin-top"><div><div class="eyebrow">CONTROL ROOM</div><h2>پنل مدیریت <em>DIANOS</em></h2></div><button class="modal-close inline" id="adminClose">×</button></div>
+    <div id="loginPanel" class="login-panel"><p>برای مدیریت محتوای سایت وارد شو.</p><label>نام کاربری<input id="adminUser" autocomplete="username" value="admin"></label><label>رمز عبور<input id="adminPass" type="password" autocomplete="current-password" placeholder="رمز عبور"></label><button class="button primary" id="loginBtn">ورود به پنل</button><div class="login-error" id="loginError"></div></div>
+    <div id="dashboard" hidden>
+      <div class="admin-tabs"><button class="tab active" data-tab="live">وضعیت و نظرسنجی</button><button class="tab" data-tab="requests">درخواست‌ها</button><button class="tab" data-tab="identity">هویت و لینک‌ها</button><button class="tab" data-tab="stories">هایلایت‌ها</button><button class="tab" data-tab="schedule">برنامه استریم</button><button class="tab" data-tab="supporters">حامی‌ها</button><button class="tab" data-tab="goal">هدف دونیت</button></div>
+      <section class="tab-panel active" id="tab-live"><label class="check"><input type="checkbox" id="editLive"> الان آنلاینم</label><label>زمان استریم بعدی<input id="editNext" type="datetime-local"></label><button class="button primary save" id="saveLive">ذخیره وضعیت</button><label>سؤال نظرسنجی<input id="editQuestion"></label><label>گزینه‌ها (هر خط یکی، ۲ تا ۶)<textarea id="editOptions" rows="4"></textarea></label><label class="check"><input type="checkbox" id="editPollOpen"> نظرسنجی باز باشد</label><button class="button primary save" id="savePoll">ذخیره نظرسنجی</button></section>
+      <section class="tab-panel" id="tab-requests"><div class="admin-list" id="adminRequestList"></div></section>
+      <section class="tab-panel" id="tab-identity"><div class="form-grid"><label>نام کانال<input id="editName"></label><label>لینک Kick<input id="editKick" dir="ltr"></label><label>لینک دونیت<input id="editDonate" dir="ltr" placeholder="https://..."></label><label>Instagram<input id="editInstagram" dir="ltr"></label><label>YouTube<input id="editYoutube" dir="ltr"></label><label>TikTok<input id="editTiktok" dir="ltr"></label><label>Discord یا لینک دیگر<input id="editDiscord" dir="ltr"></label><label>کانال تلگرام (دکمه‌ی خبرم کن)<input id="editTelegram" dir="ltr"></label></div><button class="button primary save" id="saveIdentity">ذخیره تغییرات</button></section>
+      <section class="tab-panel" id="tab-stories"><label>عنوان هایلایت<input id="newStoryTitle" placeholder="مثلاً ساخت بیت با چالش کامیونیتی"></label><label class="upload">انتخاب ویدئوی عمودی<input id="newStoryFile" type="file" accept="video/*"></label><button class="button primary save" id="addStory">افزودن هایلایت</button><div class="admin-list" id="adminStoryList"></div></section>
+      <section class="tab-panel" id="tab-schedule"><label>روزها و ساعت استریم<input id="editSchedule" placeholder="هر شب — ساعت ۲۱:۰۰"></label><label>توضیحات کوتاه<input id="editScheduleNote"></label><button class="button primary save" id="saveSchedule">ذخیره برنامه</button></section>
+      <section class="tab-panel" id="tab-supporters"><div class="form-grid"><label>نام حامی<input id="newSupporterName"></label><label>مبلغ حمایت (تومان)<input id="newSupporterAmount" type="number" min="0"></label></div><button class="button primary save" id="addSupporter">افزودن حامی</button><div class="admin-list" id="adminSupporterList"></div></section>
+      <section class="tab-panel" id="tab-goal"><div class="form-grid"><label>عنوان هدف<input id="editGoalTitle"></label><label>مبلغ هدف (تومان)<input id="editGoalTarget" type="number" min="1"></label><label>مبلغ جمع‌شده (تومان)<input id="editGoalRaised" type="number" min="0"></label></div><button class="button primary save" id="saveGoal">ذخیره هدف</button></section>
+      <div class="admin-bottom"><span id="saveStatus">مدیریت محتوا</span><button id="logoutBtn">خروج از پنل</button></div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>
